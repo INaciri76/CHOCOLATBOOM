@@ -1,0 +1,143 @@
+/* Réinitialisation et box-sizing */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Corps de page */
+body {
+    font-family: "Open Sans", sans-serif;
+    background-color: cadetblue;
+    width: 100%;
+}
+
+/* Container central */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Header */
+header {
+    text-align: center;
+    background: none;
+}
+
+/* Titres */
+h1, h2, h3 {
+    font-family: 'PT Sans Narrow', sans-serif;
+    font-size: 1.4em;
+    color: white;
+    background-color: sienna;
+    border-radius: 10px;
+    text-align: center;
+    padding: 6px;
+}
+
+/* Navigation */
+nav {
+    background-color: sienna;
+    margin-top: 15px;
+    padding: 0px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-bottom: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.4em;
+    padding: 20px;
+}
+
+nav > a:hover{
+    background-color: sienna;
+    filter: contrast(0.3);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Contenu principal */
+main {
+    display: flex;
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Section principale: bloc de gauche à 70% */
+section {
+    background-color: rgb(28, 144, 148);
+    padding: 10px;
+    width: 70%;
+    margin-right: 2px;
+    margin-bottom: auto;
+}
+
+section > h2{
+    margin-top: 15px;
+}
+
+section > img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+}
+
+section > p {
+    color: white;
+    padding: 10px 0;
+    margin-bottom: 5px;
+}
+
+/* Aside: bloc de droite  à 30% */
+aside {
+    background-color: white;
+    padding: 26px;
+    margin-top: 0; 
+    width: 30%;
+    margin-bottom: 100%;
+    
+}
+
+aside > p {
+    padding: 10px;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+
+/* Rendu tablette */
+@media (max-width: 930px) {
+    main{
+        display: block;
+        width: 80%;
+    }
+    section, aside{
+        width: 100%;
+    }
+    aside{
+        margin-top: 20px; 
+    }
+}
+
+ /* rendu Mobile */
+@media (max-width:560px){
+    aside{
+        display:none;
+    }
+    nav{
+        flex-direction: column;
+    }
+    nav a{
+        font-size: 1.4em;
+    }
+    section >img{
+        width: 100%;
+    }
+}
